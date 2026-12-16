@@ -1,0 +1,22 @@
+body {
+  background-color: black;
+    color: white;}
+@font-face {
+  font-family: 'My fount';
+    src: url('Founts/Irumu fout 2.ttf');}
+body {
+  font-family: monospace;
+}
+
+h1 {
+  font-family: dsans-serif;
+}
+p {
+  font-size: 25px;
+}
+
+/* Makes the main heading larger */
+h1 {
+    font-size: 50px;}
+a:active { color: red; }
+a:visited { color: purple; }
